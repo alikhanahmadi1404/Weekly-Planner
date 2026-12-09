@@ -1,0 +1,11 @@
+# داده‌های خصوصی و فایل‌های runtime
+/data/planner.json
+/data/login_attempts.json
+/data/backups/*.json
+!/data/backups/.gitkeep
+
+# فایل‌های سیستم‌عامل و ویرایشگر
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
